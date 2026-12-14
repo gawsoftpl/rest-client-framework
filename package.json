@@ -15,7 +15,6 @@
     "build": "tsc",
     "test": "jest",
     "release": "bin/release.sh",
-    "dev:mock": "mockoon-cli start -d openapi/mockoon.json --pname openapi",
     "dev:mock:stop": "mockoon-cli stop",
     "start:dev": "tsc --watch",
     "start:dev2": "nodemon --watch 'src/**' --ignore 'src/**/*.spec.ts' --exec 'tsc && node example/screenshot.js' ",
@@ -24,22 +23,21 @@
     "generate_model": "docker run --rm -v $PWD/src/models:/local openapitools/openapi-generator-cli generate --global-property models -i /local/api-json.json -g typescript -o /local/"
   },
   "dependencies": {
-    "axios": "^1.19.0"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
-    "@mockoon/cli": "^9.8.0",
-    "@types/jest": "^29.5.12",
-    "@types/node": "^20.11.19",
-    "@typescript-eslint/eslint-plugin": "^8.67.0",
-    "@typescript-eslint/parser": "^8.67.0",
-    "eslint": "^10.8.1",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.6",
-    "jest": "^29.7.0",
-    "jimp": "^0.22.10",
-    "nodemon": "^3.0.3",
-    "prettier": "^3.2.5",
-    "ts-jest": "^29.4.5",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "jest": "^30.4.2",
+    "jimp": "^2.3.1",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.10.3",
+    "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.3"
